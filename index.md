@@ -1,4 +1,4 @@
-# Trendel Launcher — Privacy Policy
+# Trendel Launcher Privacy Policy
 
 *Effective: 3 December 2026*  
 *Applies to: Trendel Launcher, which was called Orbit Launcher until 10 December 2026, version 0.2.162 and later, until this page says otherwise.*
